@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zj-temp.github.io/official-index-9y-com-2/sitemap.xml
